@@ -1,0 +1,154 @@
+<script type="text/javascript">
+    atOptions = {
+        'key' : '160dc06454597061e0c1e1c894aaae97',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+    };
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/160dc06454597061e0c1e1c894aaae97/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>दिवाली की शुभकामनाएं</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(45deg, #FFD700, #FFA500, #FF4500, #800000);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            max-width: 500px;
+            margin: auto;
+        }
+
+        h1 {
+            font-size: 4em;
+            font-weight: bold;
+            text-shadow: 
+                -1px -1px 0 #000,  
+                 1px -1px 0 #000,
+                -1px  1px 0 #000,
+                 1px  1px 0 #000;
+            color: #FFD700;
+            margin-bottom: 20px;
+        }
+
+        .shayari {
+            font-size: 1.5em;
+            margin: 30px 0;
+            font-style: italic;
+            color: #FFF;
+        }
+
+        input[type="text"] {
+            width: 80%;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 5px;
+            border: none;
+            font-size: 1em;
+        }
+
+        .share-button {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 10px 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        
+        #displayName {
+            font-size: 1.8em;
+            margin-top: 20px;
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Happy Diwali</h1>
+
+        <div class="shayari">
+            <p>दीप जलते जगमगाते रहें,</p>
+            <p>हम आपको आप हमें याद आते रहें,</p>
+            <p>जब तक जिंदगी है, दुआ है हमारी,</p>
+            <p>आप यूँ ही दीये की तरह जगमगाते रहें।</p>
+        </div>
+
+        <div id="nameDisplaySection" style="display:none;">
+            <p>आपको और आपके परिवार को</p>
+            <p id="displayName" style="font-size: 2em; color: #FFD700;"></p>
+            <p>की तरफ से दिवाली की हार्दिक शुभकामनाएँ।</p>
+        </div>
+
+        <div id="inputSection">
+            <input type="text" id="nameInput" placeholder="यहाँ अपना नाम लिखें">
+        </div>
+        
+        <a href="javascript:void(0);" onclick="shareOnWhatsApp()" class="share-button">
+            WhatsApp पर शेयर करें
+        </a>
+    </div>
+
+    <script>
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const name = urlParams.get('name');
+            if (name) {
+                document.getElementById('displayName').innerText = name;
+                document.getElementById('nameDisplaySection').style.display = 'block';
+                document.getElementById('inputSection').style.display = 'none';
+            }
+        };
+
+        function shareOnWhatsApp() {
+            const name = document.getElementById('nameInput').value;
+            if (name.trim() === "") {
+                alert("कृपया अपना नाम दर्ज करें।");
+                return;
+            }
+            const url = window.location.href.split('?')[0];
+            const message = encodeURIComponent(`*${name}* की तरफ से आपको और आपके पूरे परिवार को दिवाली की हार्दिक शुभकामनाएं🎁🪔🎁  🎆✨👇 नीचे लिंक पर क्लिक करें और अपने नाम का शुभकामनाएं संदेश बनाएं : \n\n` + url + `?name=${encodeURIComponent(name)}`);
+            window.open(`whatsapp://send?text=${message}`);
+        }
+    </script>
+
+</body>
+</html>
+<script type="text/javascript">
+    atOptions = {
+        'key' : '63950db06725e5216055813dc7a58f25',
+        'format' : 'iframe',
+        'height' : 90,
+        'width' : 728,
+        'params' : {}
+    };
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/63950db06725e5216055813dc7a58f25/invoke.js"></script>
